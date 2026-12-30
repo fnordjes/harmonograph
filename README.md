@@ -12,3 +12,7 @@ A static page without a build step: open `index.html` in a browser. Settings sta
 ## GitHub Pages
 
 Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
+
+## License
+
+[MIT](LICENSE). The fonts in `vendor/` keep their own licences.
